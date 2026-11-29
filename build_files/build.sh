@@ -39,6 +39,10 @@ dnf5 install -y  chezmoi
 
 dnf5 install -y kitty fish fastfetch
 
+dnf5 -y copr enable atim/starship
+dnf5 -y install  starship
+dnf5 -y copr disable atim/starship
+
 # mkdir -p /etc/skel/.config/kitty
 # echo "shell /usr/bin/fish" > /etc/skel/.config/kitty/kitty.conf
 
