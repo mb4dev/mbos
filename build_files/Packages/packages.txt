@@ -1,0 +1,10 @@
+sddm
+noctalia
+niri
+fastfetch
+chezmoi
+kitty
+fish
+bat
+eza
+
