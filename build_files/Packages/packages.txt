@@ -7,4 +7,6 @@ kitty
 fish
 bat
 eza
-
+code
+texlive-scheme-medium
+latexmk

@@ -14,4 +14,3 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 "$SCRIPT_DIR/Packages/install.sh"
 "$SCRIPT_DIR/Services/enable_services.sh"
 
-systemctl enable sddm
